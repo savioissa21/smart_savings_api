@@ -41,7 +41,6 @@ void main() {
 
       await viewModel.loadGoals();
 
-      // Uma notificação ao iniciar o carregamento e outra ao terminar.
       expect(notifications, 2);
     });
 

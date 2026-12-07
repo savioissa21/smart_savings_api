@@ -7,10 +7,6 @@ import '../viewmodels/goal_viewmodel.dart';
 import 'add_deposit_modal.dart';
 import 'add_goal_modal.dart';
 
-/// Tela de detalhes de uma meta, com o histórico de movimentações.
-///
-/// Recebe apenas o [goalId] e lê a meta do [GoalViewModel], para que a tela
-/// se atualize sozinha quando um depósito ou uma edição alterar os dados.
 class GoalDetailsView extends StatelessWidget {
   const GoalDetailsView({required this.goalId, super.key});
 

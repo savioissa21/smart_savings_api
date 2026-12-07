@@ -2,10 +2,11 @@
 
 > Trabalho prático da disciplina de Desenvolvimento Mobile: aplicativo Flutter que consome uma API REST e realiza um CRUD completo, aplicando abas, listas, gerenciamento de estado com Provider, arquitetura MVVM e validação de dados.
 
-**Autor(es):** Savio Issa <!-- adicione aqui os demais integrantes, se houver -->
-**Instituição / Curso:** _preencher_
-**Professor(a):** _preencher_
-**Data:** dezembro de 2026
+**Autor:** Savio Issa de Sousa<br>
+**Instituição:** Instituto Federal Goiano<br>
+**Curso:** Sistemas de Informação<br>
+**Professor:** Junio Cezar<br>
+**Data:** 7 de dezembro de 2026
 
 ---
 
@@ -184,12 +185,6 @@ O aplicativo lê o campo `details` e mostra a mensagem ao usuário em um `SnackB
 
 O aplicativo final permite gerenciar metas de economia de ponta a ponta. As capturas a seguir mostram as principais telas.
 
-<!--
-  COMO ADICIONAR OS PRINTS:
-  1. Rode o app no emulador e tire as capturas.
-  2. Salve as imagens em docs/screenshots/ com exatamente os nomes abaixo.
-  3. Faça commit e push. As imagens aparecerão automaticamente aqui no GitHub.
--->
 
 | Lista de metas (aba "Em andamento") | Aba "Concluídas" | Detalhes e histórico |
 |:---:|:---:|:---:|

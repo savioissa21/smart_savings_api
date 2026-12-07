@@ -1,8 +1,6 @@
 import 'package:smart_savings/models/goal_model.dart';
 import 'package:smart_savings/services/goal_api.dart';
 
-/// Implementação em memória de [GoalApi], usada para testar o ViewModel e as
-/// Views sem depender da API real.
 class FakeGoalApi implements GoalApi {
   FakeGoalApi({List<GoalModel>? goals}) : goals = [...?goals];
 
