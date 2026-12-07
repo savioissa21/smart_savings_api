@@ -45,7 +45,8 @@ class _AddGoalModalState extends State<AddGoalModal> {
     final goal = widget.goal;
     if (goal != null) {
       _titleController.text = goal.title;
-      _amountController.text = goal.targetAmount.toString();
+      _amountController.text =
+          goal.targetAmount.toStringAsFixed(2).replaceAll('.', ',');
       _dueDate = goal.dueDate;
     }
   }

@@ -1,6 +1,8 @@
 # Smart Savings (Flutter)
 
-Aplicativo Flutter com arquitetura MVVM, Provider e Material 3 para acompanhar metas, registrar depósitos e retiradas e excluir metas.
+Aplicativo Flutter com arquitetura MVVM, Provider e Material 3 para criar, editar, acompanhar e excluir metas e registrar depósitos e retiradas.
+
+> A descrição completa do projeto (objetivos, metodologia, arquitetura, endpoints, resultados e referências) está no [README principal](../README.md).
 
 ## Executar
 
@@ -35,6 +37,7 @@ lib/
   views/
     add_deposit_modal.dart
     add_goal_modal.dart
+    goal_details_view.dart
     goal_list_view.dart
 ```
 

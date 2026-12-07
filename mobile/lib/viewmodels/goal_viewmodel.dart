@@ -29,6 +29,13 @@ class GoalViewModel extends ChangeNotifier {
   List<GoalModel> get completedGoals =>
       _goals.where((goal) => goal.isCompleted).toList(growable: false);
 
+  GoalModel? goalById(int id) {
+    for (final goal in _goals) {
+      if (goal.id == id) return goal;
+    }
+    return null;
+  }
+
   double get totalSaved =>
       _goals.fold(0, (total, goal) => total + goal.currentAmount);
 
